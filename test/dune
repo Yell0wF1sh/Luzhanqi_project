@@ -1,0 +1,6 @@
+(library
+ (libraries core luzhanqi_logic_library)
+ (name luzhanqi_test_library)
+ (inline_tests)
+ (preprocess
+  (pps ppx_jane)))

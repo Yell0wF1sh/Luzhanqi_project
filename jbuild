@@ -1,0 +1,7 @@
+(library (
+  (name luzhanqi_test_library) (libraries (core luzhanqi_logic_library))))
+
+(enforce_style (
+  (jbuild_sorter ())
+  (let_syntax    ())
+  (sexp_styler   ())))

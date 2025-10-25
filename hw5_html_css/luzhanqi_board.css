@@ -1,0 +1,51 @@
+body {
+  font: 14px/1.6 system-ui, -apple-system, "Segoe UI", Roboto,
+    "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+  margin: 0;
+  padding: 24px;
+  background: #fafafa;
+  color: #111;
+}
+
+h1 {
+  font-size: 18px;
+  margin: 0 0 12px;
+  text-align: center;
+}
+
+.wrap {
+  display: flex;
+  justify-content: center;
+  overflow-x: auto;
+}
+
+#lz-root {
+  display: flex;
+  justify-content: center;
+}
+
+.lz-board {
+  border-collapse: separate;
+  border-spacing: 58px 43px;
+  /* vertical then horizontal (matches your file) */
+  table-layout: fixed;
+  background: #fafafa;
+}
+
+.lz-cell {
+  border: 1px solid #d1d5db;
+  width: 64px;
+  height: 40px;
+  text-align: center;
+  vertical-align: middle;
+  font-weight: 600;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  user-select: none;
+}
+
+.lz-cell.sel-src {
+  outline: 2px solid #3b82f6;
+}
